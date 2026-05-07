@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #FFB300; /* solar yellow */
+  --primary-hover: #FFA000;
+  --bg-dark: #0A0F1C; /* deep space */
+  --card-bg: #111827; /* dark panels */
+  --border: #1F2937;
+  --text-main: #F9FAFB;
+  --text-muted: #9CA3AF;
+  --success: #00C853;
+  --warning: #FF6F00;
+  --accent: #00E5FF; /* energy glow */
+  --danger: #EF4444;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --sidebar-width: 280px;
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-bg: rgba(17, 24, 39, 0.8);
+  --energy-glow: 0 0 15px rgba(0, 229, 255, 0.5);
+  --solar-glow: 0 0 20px rgba(255, 179, 0, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-dark);
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(255, 179, 0, 0.05) 0%, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  @apply font-outfit font-bold;
+}
+
+/* Premium Glassmorphism & Shadow Utilities */
+.glass-panel {
+  @apply bg-dark-card border border-dark-border rounded-2xl shadow-xl transition-all duration-200;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+}
+
+.hover-lift:hover {
+  @apply -translate-y-0.5 shadow-2xl;
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+.container-main {
+  @apply max-w-[1400px] mx-auto px-6 py-8;
+}
+
+/* Badge Base Styling */
+.badge {
+  @apply px-2.5 py-0.5 rounded-full text-xs font-semibold uppercase tracking-wider;
+}

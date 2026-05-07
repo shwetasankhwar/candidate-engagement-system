@@ -1,0 +1,56 @@
+{
+  "categories": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "icon": "Rocket",
+      "description": "Onboarding guides and quick setup steps to get you up and running."
+    },
+    {
+      "id": "feature-guides",
+      "title": "Feature Guides",
+      "icon": "Compass",
+      "description": "Deep dives into Dashboard, Pipeline, and AI Activities."
+    }
+  ],
+  "articles": [
+    {
+      "id": "intro-dashboard",
+      "categoryId": "getting-started",
+      "title": "Dashboard Overview",
+      "description": "Learn how to read your candidate engagement metrics.",
+      "content": "The Candidate Engagement & Pipeline Agent dashboard provides a high-level view of your recruitment funnel. Key sections include:\n\n1. **KPI Cards**: Real-time stats on total candidates and engagement scores.\n2. **Action Queue**: High-priority tasks identified by AI.\n3. **Activity Feed**: Live log of system actions.\n\nTo customize your view, use the 'Settings' page to adjust threshold values.",
+      "tags": ["dashboard", "basics", "analytics"]
+    },
+    {
+      "id": "pipeline-management",
+      "categoryId": "feature-guides",
+      "title": "Managing the Pipeline",
+      "description": "How to track and transition candidates through stages.",
+      "content": "The Pipeline page is your operational hub. \n\n- **Searching**: Use the global search bar to find candidates by name or email.\n- **Filtering**: Filter by status (Active, Unresponsive, Dropped) to focus on specific segments.\n- **Actions**: Click 'Sync' to trigger AI follow-ups manually for specific candidates.",
+      "tags": ["pipeline", "status", "filters"]
+    },
+    {
+      "id": "ai-nudges",
+      "categoryId": "feature-guides",
+      "title": "How AI Nudges Work",
+      "description": "Understanding automated candidate engagement.",
+      "content": "Our AI monitoring engine checks candidate activity every hour. If a candidate remains unresponsive past the threshold set in your settings, the agent automatically sends a personalized follow-up nudge.\n\nYou can track these actions in the **AI Activities** tab.",
+      "tags": ["ai", "nudges", "automation"]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the 'Engagement Score'?",
+      "answer": "The Engagement Score is a value from 0-100 calculated based on response time, sentiment of replies, and interaction frequency."
+    },
+    {
+      "question": "Can I manually trigger a follow-up?",
+      "answer": "Yes! In the Pipeline table, you can click the 'Sync' icon next to a candidate's name to trigger an immediate AI check."
+    },
+    {
+      "question": "How do I change the follow-up threshold?",
+      "answer": "Navigate to the Settings page. You can adjust the 'Follow-up Threshold' in hours and the 'Max Attempts' allowed before a candidate is marked as dropped."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+dist/
+build/
+.vscode/
+*.log
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+brain/
+implementation_plan.md
+task.md
+walkthrough.md
+credential_recovery.md

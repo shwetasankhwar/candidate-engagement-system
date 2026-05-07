@@ -1,0 +1,17 @@
+
+> candidate-agent@1.0.0 start
+> node index.js
+
+◇ injected env (13) from .env // tip: ⌘ suppress logs { quiet: true }
+[32minfo[39m: [AIService] Gemini AI Engine initialized with model: gemini-flash-latest {"timestamp":"2026-04-30T12:21:48.553Z"}
+Connected to MongoDB
+[32minfo[39m: [EventOrchestrator] Initializing global listeners... {"timestamp":"2026-04-30T12:21:48.937Z"}
+[32minfo[39m: [SocketService] WebSocket server initialized. {"timestamp":"2026-04-30T12:21:48.937Z"}
+[MonitoringEngine] Initialization...
+[MonitoringEngine] Scheduled daily checks.
+Server is running on port 3000
+[32minfo[39m: [InboxService] Starting poll for 3 recruiters... {"timestamp":"2026-04-30T12:21:59.206Z"}
+[API] GET /api/notifications
+[32minfo[39m: [InboxService] Connected to inbox for ankita (kamal97ankita@gmail.com) {"timestamp":"2026-04-30T12:22:31.713Z"}
+[API] GET /api/notifications
+[API] GET /api/notifications
