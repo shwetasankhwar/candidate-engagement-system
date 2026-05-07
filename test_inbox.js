@@ -5,7 +5,7 @@ const conversationService = require('./src/services/conversation.service');
 async function testInbox() {
     try {
         await mongoose.connect(process.env.MONGODB_URI);
-        const recruiterId = '69f1db1feee7c85106b36d7c'; // ankita
+        const recruiterId = 'YOUR_RECRUITER_ID_HERE'; // Generic Recruiter ID
         console.log('Testing inbox for recruiter:', recruiterId);
         
         const inbox = await conversationService.getInbox(recruiterId);

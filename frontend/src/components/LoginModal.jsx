@@ -103,7 +103,7 @@ const LoginModal = () => {
                                 <User size={18} className="input-icon" />
                                 <input 
                                     type="text" 
-                                    placeholder="e.g. Garima Singh"
+                                    placeholder="e.g. recruiters@company.com"
                                     value={formData.name}
                                     onChange={(e) => setFormData({...formData, name: e.target.value})}
                                     required

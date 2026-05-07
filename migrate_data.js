@@ -10,9 +10,9 @@ async function migrate() {
         await mongoose.connect(process.env.MONGODB_URI);
         console.log('Connected to MongoDB for migration');
 
-        const userRecruiter = await Recruiter.findOne({ email: 'kamal97ankita@gmail.com' });
+        const userRecruiter = await Recruiter.findOne({ email: 'RECRUITER_EMAIL_TO_MIGRATE' });
         if (!userRecruiter) {
-            console.error('Target recruiter kamal97ankita@gmail.com not found');
+            console.error('Target recruiter RECRUITER_EMAIL_TO_MIGRATE not found');
             process.exit(1);
         }
 

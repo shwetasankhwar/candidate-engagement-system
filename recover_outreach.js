@@ -8,9 +8,9 @@ async function recover() {
     try {
         await mongoose.connect(process.env.MONGODB_URI);
         
-        // Find all active candidates owned by ankita (69f1db1feee7c85106b36d7c)
+        // Find all active candidates owned by a specific recruiter
         const candidates = await Candidate.find({ 
-            ownedBy: new mongoose.Types.ObjectId('69f1db1feee7c85106b36d7c'),
+            ownedBy: new mongoose.Types.ObjectId('YOUR_RECRUITER_ID_HERE'),
             deletedAt: { $exists: false } 
         }).lean();
         

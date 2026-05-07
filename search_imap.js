@@ -7,7 +7,7 @@ async function searchIMAP() {
     try {
         await mongoose.connect(process.env.MONGODB_URI);
         const Recruiter = mongoose.model('Recruiter', new mongoose.Schema({ email: String, smtpPassword: String }, { strict: false }));
-        const recruiter = await Recruiter.findOne({ email: 'kamal97ankita@gmail.com' });
+        const recruiter = await Recruiter.findOne({ email: 'recruiter@example.com' });
         
         const client = new ImapFlow({
             host: 'imap.gmail.com',
@@ -24,7 +24,7 @@ async function searchIMAP() {
         let lock = await client.getMailboxLock('INBOX');
         
         try {
-            const emailsToSearch = ['danish4@wattmonk.com', 'ravikumar11@wattmonk.com', 'danish786.aps@gmail.com', 'ss03091998@gmail.com'];
+            const emailsToSearch = ['candidate1@example.com', 'candidate2@example.com'];
             console.log('Searching for emails from:', emailsToSearch);
             
             for (const email of emailsToSearch) {

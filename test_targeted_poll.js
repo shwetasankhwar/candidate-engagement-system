@@ -10,7 +10,7 @@ const Recruiter = require('./src/models/recruiter.model');
 async function targetedPoll() {
     try {
         await mongoose.connect(process.env.MONGODB_URI);
-        const recruiter = await Recruiter.findOne({ email: 'kamal97ankita@gmail.com' });
+        const recruiter = await Recruiter.findOne({ email: 'recruiter@example.com' });
         
         const client = new ImapFlow({
             host: 'imap.gmail.com',
@@ -27,7 +27,7 @@ async function targetedPoll() {
         let lock = await client.getMailboxLock('INBOX');
         
         try {
-            const targetEmail = 'danish786.aps@gmail.com';
+            const targetEmail = 'candidate@example.com';
             const sinceDate = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000);
             
             console.log(`Polling for ${targetEmail} since ${sinceDate.toISOString()}`);

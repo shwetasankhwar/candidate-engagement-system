@@ -11,15 +11,15 @@ async function testSearch() {
 
         // 1. Create test data
         const testCandidate = await Candidate.create({
-            name: 'Search Test Garima',
-            email: 'garima_test@gmail.com',
+            name: 'Test Candidate',
+            email: 'test_candidate@example.com',
             jobRole: 'Frontend Developer'
         });
         console.log('Test candidate created.');
 
         await Activity.create({
             type: 'candidate_responded',
-            subject: 'Search Test Garima',
+            subject: 'Test Candidate',
             action: 'responded to the search test.',
             candidateId: testCandidate._id,
             priority: 'HIGH'
@@ -27,7 +27,7 @@ async function testSearch() {
         console.log('Test activity created.');
 
         // 2. Mock req/res for the controller
-        const req = { query: { q: 'Garima' } };
+        const req = { query: { q: 'Test' } };
         const res = {
             json: (data) => {
                 console.log('Search Results:', JSON.stringify(data, null, 2));
